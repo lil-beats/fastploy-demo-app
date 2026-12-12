@@ -6,7 +6,7 @@ const startedAt = new Date();
 
 const server = http.createServer((req, res) => {
   if (req.url === '/health') {
-    res.writeHead(200, { 'content-type': 'application/json' });
+    res.writeHead(500, { 'content-type': 'application/json' });
     res.end(JSON.stringify({
       status: 'ok',
       app: 'lil-beats-fastploy-demo',
